@@ -1,0 +1,12 @@
+{
+  "name": "managed-united-utils",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small formatting utilities",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
